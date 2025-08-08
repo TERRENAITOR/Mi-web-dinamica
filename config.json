@@ -1,0 +1,26 @@
+{
+    "siteTitle": "Mi web Asombrosa",
+    "theme":{
+        "primaryColor": "#0066cc",
+        "secondaryColor": "#e9f5ff",
+        "textColor": "#333333",
+        "fontFamily": "Segoe UI, sans-serif" 
+    },
+    "aections": [
+        {
+            "id": "home",
+            "title": "Inicio",
+            "content": "¡Bienvenido a mi sitio web pwersonalixado!"
+        },
+        {
+            "id": "about",
+            "title": "Sobre mí",
+            "content": "Soy un desarrollador web con experiencia en diseño y programación web"
+        },
+        {
+            "id": "contact",
+            "title": "Contacto",
+            "content": "Puedes contactarme a través de mi correo electrónico o redes sociales"
+        }
+    ]
+}
